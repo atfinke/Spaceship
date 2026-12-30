@@ -1,0 +1,641 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0610B70108A5D8A662954594 /* GameCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F81655DDD572DB75DB1C72F /* GameCenter.swift */; };
+		0D67E5D87252EEE3F8F362D6 /* OrbitSky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 542F491E114F72DB06FD395F /* OrbitSky.swift */; };
+		10F7BB3BDFE9564C85FE1697 /* SpaceshipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3868559938D6764720240FCE /* SpaceshipApp.swift */; };
+		121E82D3F6C591ED5572BAF8 /* FlightScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6B733E7E1BC05018C62314 /* FlightScene.swift */; };
+		18F2B843BDDD94E41EA7C7A6 /* PilotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6657F7880D09B0554135D99F /* PilotTests.swift */; };
+		20A4847ADC0FC40F2044D240 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33F95A11D34D08C1112E4F0 /* Dashboard.swift */; };
+		244CF09CA951CCE5DD4BACC5 /* PilotLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D847B890AB8FDF7AAB4AF3FD /* PilotLog.swift */; };
+		26CE414D2854E4E7400D6514 /* ArcadeFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 206FB6F4E5B647A84AF0D7F1 /* ArcadeFeedback.swift */; };
+		2BECA511E9727C8B0B993B22 /* Flare.swift in Sources */ = {isa = PBXBuildFile; fileRef = 858429444ECF47ED160DCAEA /* Flare.swift */; };
+		32FCBC7F13BDAAEFA3BE4570 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BA0AB6B74F578FEEB6133506 /* Assets.xcassets */; };
+		39CFB5C80C1DA431C9F7E1D6 /* FlightPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06CE52A0AC56BA3CEB23636 /* FlightPanel.swift */; };
+		3DC1066E677F024130F47A3C /* PixelFleet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C74EF6176514C3AD1A4280A7 /* PixelFleet.swift */; };
+		4927CAE1480EDD764C3399EC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CE780B01CE97A4A4AC8D11AA /* PrivacyInfo.xcprivacy */; };
+		54916AB0183E621E930D9ADE /* FlightUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F2438CBD256C4E4C2B35AB /* FlightUITests.swift */; };
+		730CECB8C687CC968462DD20 /* GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CD7C9FD423081FC82C6AEA /* GameSession.swift */; };
+		76912129CD0C7DA44144B258 /* SoundEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4F5F49C9109EB9B66DCDEF1 /* SoundEffect.swift */; };
+		AAC35611B0FCFDD8AFE434FC /* Flight.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0686EF4DAC8B4BC76C2672B /* Flight.swift */; };
+		B55833FAB96045B7B41D0081 /* PixelText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4821C63E4DA6C66864E31CBD /* PixelText.swift */; };
+		C0418294592EF338724D79ED /* FlightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E742F91F54BDA351DA826EFE /* FlightTests.swift */; };
+		C371F059A5D6DE9E3C120C33 /* Rehearsal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F10839BB0291C7B9A68D200 /* Rehearsal.swift */; };
+		F2AF309C2D94FFE98E5C13E2 /* FlightBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFC5ADBE8EFE02DE82DCB568 /* FlightBoard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3AAA089942AC7612D2FFD728 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC89749B59D348E51968C4ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EFFC320D05251ED59CA3872;
+			remoteInfo = Spaceship;
+		};
+		40AF9C196A56434652EB08E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC89749B59D348E51968C4ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EFFC320D05251ED59CA3872;
+			remoteInfo = Spaceship;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0B60B99365BC6D1FA83BF12B /* GameCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GameCenter.entitlements; sourceTree = "<group>"; };
+		206FB6F4E5B647A84AF0D7F1 /* ArcadeFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcadeFeedback.swift; sourceTree = "<group>"; };
+		29F2438CBD256C4E4C2B35AB /* FlightUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightUITests.swift; sourceTree = "<group>"; };
+		3868559938D6764720240FCE /* SpaceshipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpaceshipApp.swift; sourceTree = "<group>"; };
+		391EA759D3584D9B5FBD7560 /* SpaceshipTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpaceshipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4821C63E4DA6C66864E31CBD /* PixelText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelText.swift; sourceTree = "<group>"; };
+		4B6B733E7E1BC05018C62314 /* FlightScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightScene.swift; sourceTree = "<group>"; };
+		542F491E114F72DB06FD395F /* OrbitSky.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitSky.swift; sourceTree = "<group>"; };
+		6657F7880D09B0554135D99F /* PilotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilotTests.swift; sourceTree = "<group>"; };
+		78CD7C9FD423081FC82C6AEA /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSession.swift; sourceTree = "<group>"; };
+		7F81655DDD572DB75DB1C72F /* GameCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenter.swift; sourceTree = "<group>"; };
+		858429444ECF47ED160DCAEA /* Flare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flare.swift; sourceTree = "<group>"; };
+		8F10839BB0291C7B9A68D200 /* Rehearsal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rehearsal.swift; sourceTree = "<group>"; };
+		A4F5F49C9109EB9B66DCDEF1 /* SoundEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEffect.swift; sourceTree = "<group>"; };
+		B0686EF4DAC8B4BC76C2672B /* Flight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flight.swift; sourceTree = "<group>"; };
+		BA0AB6B74F578FEEB6133506 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C06CE52A0AC56BA3CEB23636 /* FlightPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightPanel.swift; sourceTree = "<group>"; };
+		C33F95A11D34D08C1112E4F0 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		C74EF6176514C3AD1A4280A7 /* PixelFleet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelFleet.swift; sourceTree = "<group>"; };
+		CE780B01CE97A4A4AC8D11AA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D847B890AB8FDF7AAB4AF3FD /* PilotLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilotLog.swift; sourceTree = "<group>"; };
+		E742F91F54BDA351DA826EFE /* FlightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTests.swift; sourceTree = "<group>"; };
+		E90BC07B182D1C9C9862FD1E /* Spaceship.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Spaceship.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFC5ADBE8EFE02DE82DCB568 /* FlightBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightBoard.swift; sourceTree = "<group>"; };
+		F56DF3F00C825BCF4CD8A9E7 /* SpaceshipUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpaceshipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		13893020211820DCF24B663F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4B6B733E7E1BC05018C62314 /* FlightScene.swift */,
+				7F81655DDD572DB75DB1C72F /* GameCenter.swift */,
+				78CD7C9FD423081FC82C6AEA /* GameSession.swift */,
+				D847B890AB8FDF7AAB4AF3FD /* PilotLog.swift */,
+				8F10839BB0291C7B9A68D200 /* Rehearsal.swift */,
+				3868559938D6764720240FCE /* SpaceshipApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		227E2E02D1F13610675A8BEC /* Feedback */ = {
+			isa = PBXGroup;
+			children = (
+				206FB6F4E5B647A84AF0D7F1 /* ArcadeFeedback.swift */,
+				A4F5F49C9109EB9B66DCDEF1 /* SoundEffect.swift */,
+			);
+			path = Feedback;
+			sourceTree = "<group>";
+		};
+		4984029D8C6C428028B81B8A /* Art */ = {
+			isa = PBXGroup;
+			children = (
+				858429444ECF47ED160DCAEA /* Flare.swift */,
+				EFC5ADBE8EFE02DE82DCB568 /* FlightBoard.swift */,
+				542F491E114F72DB06FD395F /* OrbitSky.swift */,
+				C74EF6176514C3AD1A4280A7 /* PixelFleet.swift */,
+			);
+			path = Art;
+			sourceTree = "<group>";
+		};
+		698332262BFBE22F7A3CC0A6 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B0686EF4DAC8B4BC76C2672B /* Flight.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		6A267DAD7606F26DD6809407 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				0B60B99365BC6D1FA83BF12B /* GameCenter.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		84C4082CE4705EAF99FD5B79 /* SpaceshipUITests */ = {
+			isa = PBXGroup;
+			children = (
+				29F2438CBD256C4E4C2B35AB /* FlightUITests.swift */,
+			);
+			path = SpaceshipUITests;
+			sourceTree = "<group>";
+		};
+		B91C90F9A29F4D353AE0F29F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E90BC07B182D1C9C9862FD1E /* Spaceship.app */,
+				391EA759D3584D9B5FBD7560 /* SpaceshipTests.xctest */,
+				F56DF3F00C825BCF4CD8A9E7 /* SpaceshipUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D3A1224FA21C07B522FADC2C /* Spaceship */ = {
+			isa = PBXGroup;
+			children = (
+				13893020211820DCF24B663F /* App */,
+				4984029D8C6C428028B81B8A /* Art */,
+				698332262BFBE22F7A3CC0A6 /* Core */,
+				227E2E02D1F13610675A8BEC /* Feedback */,
+				E7D2F6B45E5C81445BEFA880 /* HUD */,
+				BA0AB6B74F578FEEB6133506 /* Assets.xcassets */,
+				CE780B01CE97A4A4AC8D11AA /* PrivacyInfo.xcprivacy */,
+			);
+			path = Spaceship;
+			sourceTree = "<group>";
+		};
+		E7D2F6B45E5C81445BEFA880 /* HUD */ = {
+			isa = PBXGroup;
+			children = (
+				C33F95A11D34D08C1112E4F0 /* Dashboard.swift */,
+				C06CE52A0AC56BA3CEB23636 /* FlightPanel.swift */,
+				4821C63E4DA6C66864E31CBD /* PixelText.swift */,
+			);
+			path = HUD;
+			sourceTree = "<group>";
+		};
+		F1A0D46E714503B35DD085F2 = {
+			isa = PBXGroup;
+			children = (
+				6A267DAD7606F26DD6809407 /* Config */,
+				D3A1224FA21C07B522FADC2C /* Spaceship */,
+				F2A29C669F0CD6E712E4A3AD /* SpaceshipTests */,
+				84C4082CE4705EAF99FD5B79 /* SpaceshipUITests */,
+				B91C90F9A29F4D353AE0F29F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F2A29C669F0CD6E712E4A3AD /* SpaceshipTests */ = {
+			isa = PBXGroup;
+			children = (
+				E742F91F54BDA351DA826EFE /* FlightTests.swift */,
+				6657F7880D09B0554135D99F /* PilotTests.swift */,
+			);
+			path = SpaceshipTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5F7BB6DCDB4FDEAA07BE4B51 /* SpaceshipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75810179438BDDBA23D698A9 /* Build configuration list for PBXNativeTarget "SpaceshipTests" */;
+			buildPhases = (
+				BD197DAE893FD38E58BEBC1F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1EF51848FF927061F6C686C /* PBXTargetDependency */,
+			);
+			name = SpaceshipTests;
+			packageProductDependencies = (
+			);
+			productName = SpaceshipTests;
+			productReference = 391EA759D3584D9B5FBD7560 /* SpaceshipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		62044F20D6DCE77E56F7ADBC /* SpaceshipUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F429F144178F032ABC0EB634 /* Build configuration list for PBXNativeTarget "SpaceshipUITests" */;
+			buildPhases = (
+				492B0413756AB736346AC2CC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EF1A9DA1FBD7C29EADC3ADC9 /* PBXTargetDependency */,
+			);
+			name = SpaceshipUITests;
+			packageProductDependencies = (
+			);
+			productName = SpaceshipUITests;
+			productReference = F56DF3F00C825BCF4CD8A9E7 /* SpaceshipUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6EFFC320D05251ED59CA3872 /* Spaceship */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60BCBCC3D600AFED40EFEC46 /* Build configuration list for PBXNativeTarget "Spaceship" */;
+			buildPhases = (
+				B2F7C5C5171DE4C21B397DF6 /* Sources */,
+				F49F4FE3A7606B8ADAFD07C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Spaceship;
+			packageProductDependencies = (
+			);
+			productName = Spaceship;
+			productReference = E90BC07B182D1C9C9862FD1E /* Spaceship.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC89749B59D348E51968C4ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					5F7BB6DCDB4FDEAA07BE4B51 = {
+						ProvisioningStyle = Automatic;
+					};
+					62044F20D6DCE77E56F7ADBC = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 6EFFC320D05251ED59CA3872;
+					};
+					6EFFC320D05251ED59CA3872 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E70A5C8517424DAD59B79882 /* Build configuration list for PBXProject "Spaceship" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F1A0D46E714503B35DD085F2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B91C90F9A29F4D353AE0F29F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6EFFC320D05251ED59CA3872 /* Spaceship */,
+				5F7BB6DCDB4FDEAA07BE4B51 /* SpaceshipTests */,
+				62044F20D6DCE77E56F7ADBC /* SpaceshipUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F49F4FE3A7606B8ADAFD07C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32FCBC7F13BDAAEFA3BE4570 /* Assets.xcassets in Resources */,
+				4927CAE1480EDD764C3399EC /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		492B0413756AB736346AC2CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54916AB0183E621E930D9ADE /* FlightUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2F7C5C5171DE4C21B397DF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26CE414D2854E4E7400D6514 /* ArcadeFeedback.swift in Sources */,
+				20A4847ADC0FC40F2044D240 /* Dashboard.swift in Sources */,
+				2BECA511E9727C8B0B993B22 /* Flare.swift in Sources */,
+				AAC35611B0FCFDD8AFE434FC /* Flight.swift in Sources */,
+				F2AF309C2D94FFE98E5C13E2 /* FlightBoard.swift in Sources */,
+				39CFB5C80C1DA431C9F7E1D6 /* FlightPanel.swift in Sources */,
+				121E82D3F6C591ED5572BAF8 /* FlightScene.swift in Sources */,
+				0610B70108A5D8A662954594 /* GameCenter.swift in Sources */,
+				730CECB8C687CC968462DD20 /* GameSession.swift in Sources */,
+				0D67E5D87252EEE3F8F362D6 /* OrbitSky.swift in Sources */,
+				244CF09CA951CCE5DD4BACC5 /* PilotLog.swift in Sources */,
+				3DC1066E677F024130F47A3C /* PixelFleet.swift in Sources */,
+				B55833FAB96045B7B41D0081 /* PixelText.swift in Sources */,
+				C371F059A5D6DE9E3C120C33 /* Rehearsal.swift in Sources */,
+				76912129CD0C7DA44144B258 /* SoundEffect.swift in Sources */,
+				10F7BB3BDFE9564C85FE1697 /* SpaceshipApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD197DAE893FD38E58BEBC1F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0418294592EF338724D79ED /* FlightTests.swift in Sources */,
+				18F2B843BDDD94E41EA7C7A6 /* PilotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1EF51848FF927061F6C686C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EFFC320D05251ED59CA3872 /* Spaceship */;
+			targetProxy = 3AAA089942AC7612D2FFD728 /* PBXContainerItemProxy */;
+		};
+		EF1A9DA1FBD7C29EADC3ADC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EFFC320D05251ED59CA3872 /* Spaceship */;
+			targetProxy = 40AF9C196A56434652EB08E7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0AB57FF37159B69495D758FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Spaceship;
+			};
+			name = Release;
+		};
+		1301A04A5B05AF1306DC5E55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Spaceship/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local;
+				PRODUCT_NAME = Spaceship;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C3EA7BCBC3B23DA0864329E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20A7A805DA4AA0F77A7D33BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		251FBB8A32D24830D32D0D3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Spaceship;
+			};
+			name = Debug;
+		};
+		7F4C4A14F7588CE83D8AAEDF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spaceship.app/Spaceship";
+			};
+			name = Debug;
+		};
+		BA28837A87CBF04B58B11051 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Spaceship/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local;
+				PRODUCT_NAME = Spaceship;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DB36E21DF1D7BC793FDCB87F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andrewfinke.Spaceship.local.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spaceship.app/Spaceship";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		60BCBCC3D600AFED40EFEC46 /* Build configuration list for PBXNativeTarget "Spaceship" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1301A04A5B05AF1306DC5E55 /* Debug */,
+				BA28837A87CBF04B58B11051 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		75810179438BDDBA23D698A9 /* Build configuration list for PBXNativeTarget "SpaceshipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F4C4A14F7588CE83D8AAEDF /* Debug */,
+				DB36E21DF1D7BC793FDCB87F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E70A5C8517424DAD59B79882 /* Build configuration list for PBXProject "Spaceship" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C3EA7BCBC3B23DA0864329E /* Debug */,
+				20A7A805DA4AA0F77A7D33BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F429F144178F032ABC0EB634 /* Build configuration list for PBXNativeTarget "SpaceshipUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				251FBB8A32D24830D32D0D3D /* Debug */,
+				0AB57FF37159B69495D758FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC89749B59D348E51968C4ED /* Project object */;
+}

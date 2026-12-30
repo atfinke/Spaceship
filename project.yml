@@ -1,0 +1,74 @@
+name: Spaceship
+options:
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+  groupSortPosition: top
+  xcodeVersion: "27.0"
+fileGroups:
+  - Config
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    GENERATE_INFOPLIST_FILE: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_EMIT_LOC_STRINGS: NO
+    DEVELOPMENT_LANGUAGE: en
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: "1.0"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  Spaceship:
+    type: application
+    platform: iOS
+    sources:
+      - path: Spaceship
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andrewfinke.Spaceship.local
+        PRODUCT_NAME: Spaceship
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Spaceship/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+  SpaceshipTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [SpaceshipTests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andrewfinke.Spaceship.local.tests
+    dependencies:
+      - target: Spaceship
+  SpaceshipUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SpaceshipUITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andrewfinke.Spaceship.local.uitests
+        TEST_TARGET_NAME: Spaceship
+    dependencies:
+      - target: Spaceship
+schemes:
+  Spaceship:
+    build:
+      targets:
+        Spaceship: all
+        SpaceshipTests: [test]
+        SpaceshipUITests: [test]
+    test:
+      targets:
+        - SpaceshipTests
+        - SpaceshipUITests
+      gatherCoverageData: false
+    run:
+      config: Debug
+    archive:
+      config: Release
